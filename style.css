@@ -1,0 +1,499 @@
+/* ===== Fanfare 12o5 — style Marinière ===== */
+:root {
+  --marine: #1b2a4a;
+  --marine-clair: #2f4573;
+  --blanc: #ffffff;
+  --ecume: #f4f6fa;
+  --rouge: #d62828;
+  --rouge-fonce: #a61d1d;
+  --encre: #16213a;
+  --gris: #5d6780;
+  --rayon: 6px;
+  /* Les rayures : bleu marine sur blanc */
+  --rayures: repeating-linear-gradient(
+    180deg,
+    var(--blanc) 0 36px,
+    var(--marine) 36px 46px
+  );
+  /* Notes de musique posées sur les rayures */
+  --notes: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='276'%3E%3Cdefs%3E%3Cg id='c'%3E%3Cellipse cx='0' cy='0' rx='9' ry='6.5' transform='rotate(-20)'/%3E%3Crect x='6.5' y='-44' width='3' height='43'/%3E%3Cpath d='M9.5 -44 C12 -32 26 -30 22 -12 C21 -22 15 -26 9.5 -28 Z'/%3E%3C/g%3E%3Cg id='d'%3E%3Cellipse cx='0' cy='0' rx='9' ry='6.5' transform='rotate(-20)'/%3E%3Cellipse cx='30' cy='-6' rx='9' ry='6.5' transform='rotate(-20 30 -6)'/%3E%3Crect x='6.5' y='-44' width='3' height='43'/%3E%3Crect x='36.5' y='-50' width='3' height='43'/%3E%3Cpath d='M6.5 -44 L39.5 -50 L39.5 -42 L6.5 -36 Z'/%3E%3C/g%3E%3C/defs%3E%3Cg fill='%23d62828' stroke='%23ffffff' stroke-width='2.5' paint-order='stroke'%3E%3Cuse href='%23c' transform='translate(50 80) rotate(-12)'/%3E%3Cuse href='%23d' transform='translate(200 120) rotate(8) scale(0.9)'/%3E%3Cuse href='%23c' transform='translate(110 240) rotate(12) scale(0.85)'/%3E%3C/g%3E%3C/svg%3E");
+  --rayures-fines: repeating-linear-gradient(
+    180deg,
+    var(--blanc) 0 10px,
+    var(--marine) 10px 14px
+  );
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--encre);
+  background: var(--ecume);
+}
+
+h1, h2, h3, .logo {
+  font-family: "Bitter", Georgia, serif;
+  line-height: 1.2;
+}
+
+a { color: var(--rouge); font-weight: 600; }
+
+img { max-width: 100%; display: block; }
+
+.conteneur { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+/* ----- En-tête et menu ----- */
+header {
+  background: var(--blanc);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(27, 42, 74, 0.12);
+}
+/* Bande rayée sous le menu */
+header::after {
+  content: "";
+  display: block;
+  height: 28px;
+  background: var(--rayures-fines);
+}
+header .conteneur {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+.logo {
+  color: var(--marine);
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+}
+nav a {
+  display: block;
+  padding: 8px 14px;
+  border-radius: 999px;
+  color: var(--marine);
+  text-decoration: none;
+  font-weight: 700;
+}
+nav a:hover { background: var(--ecume); }
+nav a.actif { background: var(--rouge); color: var(--blanc); }
+
+/* ----- Bandeau de titre des pages : marinière ----- */
+.bandeau {
+  background: var(--notes), var(--rayures);
+  text-align: center;
+  padding: 50px 20px;
+}
+.bandeau h1,
+.bandeau p {
+  display: inline-block;
+  background: var(--blanc);
+  color: var(--marine);
+  padding: 6px 22px;
+  margin: 0;
+}
+.bandeau h1 {
+  font-size: 2.4rem;
+  border: 4px solid var(--marine);
+  box-shadow: 6px 6px 0 var(--rouge);
+}
+.bandeau p {
+  display: table;
+  margin: 18px auto 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 999px;
+}
+
+/* ----- Page d'accueil ----- */
+.accueil {
+  background: var(--notes), var(--rayures);
+  text-align: center;
+  padding: 90px 20px 100px;
+}
+.accueil h1 {
+  display: inline-block;
+  font-size: clamp(2.6rem, 7vw, 4.5rem);
+  margin: 0 0 20px;
+  padding: 10px 34px;
+  background: var(--blanc);
+  color: var(--marine);
+  border: 5px solid var(--marine);
+  box-shadow: 8px 8px 0 var(--rouge);
+}
+.accueil .slogan {
+  display: table;
+  margin: 0 auto 30px;
+  padding: 6px 20px;
+  background: var(--marine);
+  color: var(--blanc);
+  font-size: 1.25rem;
+  border-radius: 999px;
+}
+
+.bouton {
+  display: inline-block;
+  background: var(--rouge);
+  color: var(--blanc);
+  padding: 12px 26px;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  margin: 5px;
+  border: 3px solid var(--rouge);
+}
+.bouton:hover { background: var(--rouge-fonce); border-color: var(--rouge-fonce); }
+.bouton.secondaire {
+  background: var(--blanc);
+  color: var(--marine);
+  border-color: var(--marine);
+}
+.bouton.secondaire:hover { background: var(--marine); color: var(--blanc); }
+
+section { padding: 60px 0; }
+section h2 {
+  font-size: 2rem;
+  margin-top: 0;
+  color: var(--marine);
+}
+/* Petit trait rouge sous les titres */
+section h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 5px;
+  margin-top: 8px;
+  background: var(--rouge);
+  border-radius: 3px;
+}
+
+/* ----- Grilles de cartes ----- */
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 24px;
+}
+.carte {
+  background: var(--blanc);
+  border-radius: var(--rayon);
+  padding: 24px;
+  border: 2px solid var(--marine);
+  box-shadow: 5px 5px 0 var(--marine);
+  position: relative;
+  overflow: hidden;
+}
+/* Rayures en haut de chaque carte */
+.carte::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 14px;
+  background: var(--rayures-fines);
+}
+.carte h3 { margin-top: 10px; color: var(--marine); }
+
+/* ----- Musiciens ----- */
+.pupitre { margin-bottom: 50px; }
+.pupitre h2 { padding-bottom: 6px; }
+.musicien { text-align: center; }
+.avatar {
+  width: 110px;
+  height: 110px;
+  margin: 14px auto 14px;
+  border-radius: 50%;
+  background: var(--rayures-fines);
+  color: var(--marine);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Bitter", Georgia, serif;
+  font-size: 2rem;
+  font-weight: 700;
+  overflow: hidden;
+  border: 4px solid var(--marine);
+  /* Initiales lisibles sur les rayures */
+  text-shadow:
+    -2px -2px 0 var(--blanc), 2px -2px 0 var(--blanc),
+    -2px 2px 0 var(--blanc), 2px 2px 0 var(--blanc);
+}
+.avatar img { width: 100%; height: 100%; object-fit: cover; }
+.musicien h3 { margin: 0 0 4px; }
+.musicien .instrument { color: var(--gris); margin: 0; }
+
+/* ----- Événements ----- */
+.evenement {
+  display: flex;
+  gap: 24px;
+  background: var(--blanc);
+  border-radius: var(--rayon);
+  border: 2px solid var(--marine);
+  box-shadow: 5px 5px 0 var(--marine);
+  margin-bottom: 22px;
+  overflow: hidden;
+}
+.evenement .date {
+  flex: 0 0 110px;
+  background: var(--marine);
+  color: var(--blanc);
+  text-align: center;
+  padding: 20px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-right: 8px solid transparent;
+  border-image: var(--rayures-fines) 1;
+}
+.evenement .jour { font-size: 2.4rem; font-weight: 700; line-height: 1; font-family: "Bitter", Georgia, serif; }
+.evenement .mois { text-transform: uppercase; letter-spacing: 1px; color: #ffb4b4; font-weight: 700; }
+.evenement .details { padding: 20px 20px 20px 0; }
+.evenement h3 { margin: 6px 0; color: var(--marine); }
+.evenement p { margin: 4px 0; }
+.etiquette {
+  display: inline-block;
+  font-size: 0.85rem;
+  background: var(--rouge);
+  color: var(--blanc);
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+.passe { opacity: 0.55; box-shadow: none; }
+
+/* ----- Musiques ----- */
+table.repertoire {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--blanc);
+  border: 2px solid var(--marine);
+  box-shadow: 5px 5px 0 var(--marine);
+}
+.repertoire th, .repertoire td { padding: 12px 16px; text-align: left; }
+.repertoire th {
+  background: var(--marine);
+  color: var(--blanc);
+  border-bottom: 5px solid var(--rouge);
+}
+.repertoire tr:nth-child(even) td { background: #e9edf5; }
+.repertoire audio { height: 34px; max-width: 220px; }
+
+.video {
+  position: relative;
+  padding-top: 56.25%;
+  border-radius: var(--rayon);
+  overflow: hidden;
+  background: var(--marine);
+  border: 4px solid var(--marine);
+  box-shadow: 8px 8px 0 var(--rouge);
+}
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* ----- Pied de page ----- */
+footer {
+  background: var(--marine);
+  color: #d5dbe8;
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 0.95rem;
+  position: relative;
+}
+footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 14px;
+  background: var(--rayures-fines);
+}
+footer p { margin: 14px 0 0; }
+footer a { color: #ffb4b4; }
+
+/* ----- Mobile ----- */
+@media (max-width: 640px) {
+  header .conteneur { justify-content: center; }
+  nav ul { justify-content: center; }
+  .accueil h1, .bandeau h1 { box-shadow: 5px 5px 0 var(--rouge); }
+  .evenement { flex-direction: column; gap: 0; }
+  .evenement .date {
+    flex-direction: row; gap: 10px; align-items: baseline; justify-content: center;
+    padding: 12px; border-right: 0;
+  }
+  .evenement .details { padding: 16px 20px; }
+  .repertoire th:nth-child(3), .repertoire td:nth-child(3) { display: none; }
+}
+
+/* ===== Page Portfolio ===== */
+.chiffres {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+.chiffre {
+  background: var(--marine);
+  color: var(--blanc);
+  text-align: center;
+  padding: 26px 16px;
+  border-radius: var(--rayon);
+  box-shadow: 5px 5px 0 var(--rouge);
+}
+.chiffre .nombre {
+  display: block;
+  font-family: "Bitter", Georgia, serif;
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.filtres { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+.filtre {
+  font: inherit;
+  font-weight: 700;
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 2px solid var(--marine);
+  background: var(--blanc);
+  color: var(--marine);
+  cursor: pointer;
+}
+.filtre:hover { background: var(--ecume); }
+.filtre.actif { background: var(--marine); color: var(--blanc); }
+
+.galerie {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 22px;
+}
+.galerie figure {
+  margin: 0;
+  background: var(--blanc);
+  border: 2px solid var(--marine);
+  box-shadow: 5px 5px 0 var(--marine);
+  border-radius: var(--rayon);
+  overflow: hidden;
+}
+.galerie figure[hidden] { display: none; }
+.galerie img,
+.photo-vide {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+.galerie figure:hover img { transform: scale(1.04); }
+.photo-vide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--rayures-fines);
+  color: var(--marine);
+  font-weight: 700;
+}
+.photo-vide { background: var(--notes), var(--rayures); font-size: 0; }
+.photo-vide::before {
+  content: "📷 Photo à ajouter";
+  font-size: 1rem;
+  background: var(--blanc);
+  padding: 6px 16px;
+  border-radius: 999px;
+  border: 2px solid var(--marine);
+}
+.galerie figcaption {
+  padding: 10px 14px;
+  font-weight: 700;
+  color: var(--marine);
+  border-top: 2px solid var(--marine);
+}
+
+.grille-videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+.legende { font-weight: 700; color: var(--marine); margin: 14px 0 0; }
+
+.visionneuse {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(22, 33, 58, 0.92);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  cursor: zoom-out;
+}
+.visionneuse[hidden] { display: none; }
+.visionneuse img {
+  max-height: 80vh;
+  border: 6px solid var(--blanc);
+  box-shadow: 8px 8px 0 var(--rouge);
+}
+.visionneuse p { color: var(--blanc); font-weight: 700; font-size: 1.2rem; }
+.visionneuse .fermer {
+  position: absolute;
+  top: 16px;
+  right: 22px;
+  font-size: 2.4rem;
+  background: none;
+  border: 0;
+  color: var(--blanc);
+  cursor: pointer;
+}
+@media (max-width: 640px) {
+  .grille-videos { grid-template-columns: 1fr; }
+}
+
+/* ===== Logo ===== */
+.logo { display: flex; align-items: center; gap: 10px; }
+.logo img { height: 54px; width: auto; }
+.accueil h1.avec-logo {
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  margin-bottom: 24px;
+}
+.accueil h1.avec-logo img {
+  width: min(560px, 88vw);
+  padding: 22px 30px;
+  margin: 0 auto;
+  background: var(--blanc);
+  border-radius: 18px;
+  border: 5px solid var(--marine);
+  box-shadow: 8px 8px 0 var(--rouge);
+}
+
+/* Portraits des musiciens */
+.pupitre .grille { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 24px; }
+.musicien { padding: 30px 16px 22px; }
+.musicien .avatar {
+  width: 200px;
+  height: 200px;
+  margin: 10px auto 18px;
+  background: var(--blanc);
+  border: 6px solid var(--marine);
+  box-shadow: none;
+}
+.musicien h3 { font-size: 1.4rem; }
+.musicien .instrument { font-size: 1.05rem; }
