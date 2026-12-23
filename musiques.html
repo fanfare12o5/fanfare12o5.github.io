@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fanfare 12°5 — Musiques</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+
+  <header>
+    <div class="conteneur">
+      <a href="index.html" class="logo"><img src="images/logo-petit.png" alt="Fanfare 12°5 — accueil"></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="musiciens.html">Musiciens</a></li>
+          <li><a href="evenements.html">Événements</a></li>
+          <li><a href="musiques.html" class="actif">Musiques</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="bandeau">
+      <h1>Nos musiques</h1>
+      <p>Le répertoire de la fanfare</p>
+    </div>
+
+    <section>
+      <div class="conteneur">
+        <h2>Répertoire</h2>
+
+        <!--
+          Pour ajouter un extrait audio : mettez le fichier MP3 dans un dossier "audio"
+          du dépôt et remplacez la cellule "Bientôt" par :
+            <audio controls src="audio/nom-du-fichier.mp3"></audio>
+        -->
+
+        <table class="repertoire">
+          <thead>
+            <tr>
+              <th>Titre</th>
+              <th>Style</th>
+              <th>Arrangement</th>
+              <th>Écouter</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Titre du morceau 1</td>
+              <td>Marche</td>
+              <td>Traditionnel</td>
+              <td><audio controls src="audio/morceau1.mp3"></audio></td>
+            </tr>
+            <tr>
+              <td>Titre du morceau 2</td>
+              <td>Funk</td>
+              <td>Arr. C. Martin</td>
+              <td>Bientôt</td>
+            </tr>
+            <tr>
+              <td>Titre du morceau 3</td>
+              <td>Latino</td>
+              <td>Arr. T. Petit</td>
+              <td>Bientôt</td>
+            </tr>
+            <tr>
+              <td>Titre du morceau 4</td>
+              <td>Pop</td>
+              <td>Arr. H. Moreau</td>
+              <td>Bientôt</td>
+            </tr>
+            <tr>
+              <td>Titre du morceau 5</td>
+              <td>Bandas</td>
+              <td>Traditionnel</td>
+              <td>Bientôt</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section style="background:#fff;">
+      <div class="conteneur">
+        <h2>En vidéo</h2>
+        <!--
+          Pour une vidéo YouTube : remplacez VIDEO_ID par l'identifiant de la vidéo
+          (la partie après "v=" dans l'adresse YouTube).
+        -->
+        <div class="video">
+          <iframe src="https://www.youtube.com/embed/VIDEO_ID"
+                  title="Vidéo de la Fanfare 12°5"
+                  allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Fanfare 12°5 — <a href="mailto:contact@exemple.fr">contact@exemple.fr</a></p>
+  </footer>
+
+</body>
+</html>

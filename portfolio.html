@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fanfare 12°5 — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+
+  <header>
+    <div class="conteneur">
+      <a href="index.html" class="logo"><img src="images/logo-petit.png" alt="Fanfare 12°5 — accueil"></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="musiciens.html">Musiciens</a></li>
+          <li><a href="evenements.html">Événements</a></li>
+          <li><a href="musiques.html">Musiques</a></li>
+          <li><a href="portfolio.html" class="actif">Portfolio</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="bandeau">
+      <h1>Portfolio</h1>
+      <p>La fanfare en images</p>
+    </div>
+
+    <!-- ===== Chiffres clés ===== -->
+    <section>
+      <div class="conteneur">
+        <h2>En quelques chiffres</h2>
+        <!-- Remplacez les chiffres par les vôtres -->
+        <div class="chiffres">
+          <div class="chiffre"><span class="nombre">20</span><span>musiciens</span></div>
+          <div class="chiffre"><span class="nombre">150+</span><span>prestations</span></div>
+          <div class="chiffre"><span class="nombre">100</span><span>morceaux au répertoire</span></div>
+          <div class="chiffre"><span class="nombre">30</span><span>ans de fanfare</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Galerie photos ===== -->
+    <section style="background:#fff;">
+      <div class="conteneur">
+        <h2>Galerie photos</h2>
+
+        <div class="filtres">
+          <button class="filtre actif" data-filtre="tout">Tout</button>
+          <button class="filtre" data-filtre="defile">Défilés</button>
+          <button class="filtre" data-filtre="concert">Concerts</button>
+          <button class="filtre" data-filtre="prive">Mariages et fêtes</button>
+        </div>
+
+        <!--
+          Pour chaque photo :
+            1. mettez l'image dans un dossier "images" du dépôt ;
+            2. remplacez <div class="photo-vide">…</div> par
+               <img src="images/nom-de-la-photo.jpg" alt="Description de la photo">
+            3. data-categorie = defile, concert ou prive (pour les filtres).
+        -->
+        <div class="galerie">
+          <figure data-categorie="defile">
+            <div class="photo-vide">Photo à ajouter</div>
+            <figcaption>Carnaval 2026</figcaption>
+          </figure>
+          <figure data-categorie="concert">
+            <div class="photo-vide">Photo à ajouter</div>
+            <figcaption>Fête de la musique</figcaption>
+          </figure>
+          <figure data-categorie="prive">
+            <div class="photo-vide">Photo à ajouter</div>
+            <figcaption>Mariage</figcaption>
+          </figure>
+          <figure data-categorie="defile">
+            <div class="photo-vide">Photo à ajouter</div>
+            <figcaption>Défilé du 14 juillet</figcaption>
+          </figure>
+          <figure data-categorie="concert">
+            <div class="photo-vide">Photo à ajouter</div>
+            <figcaption>Concert du Nouvel An</figcaption>
+          </figure>
+          <figure data-categorie="prive">
+            <div class="photo-vide">Photo à ajouter</div>
+            <figcaption>Anniversaire</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Vidéos ===== -->
+    <section>
+      <div class="conteneur">
+        <h2>Vidéos</h2>
+        <!-- Remplacez VIDEO_ID_1 et VIDEO_ID_2 par les identifiants de vos vidéos YouTube -->
+        <div class="grille-videos">
+          <div>
+            <div class="video">
+              <iframe src="https://www.youtube.com/embed/VIDEO_ID_1" title="Vidéo 1" allowfullscreen></iframe>
+            </div>
+            <p class="legende">Titre de la vidéo 1</p>
+          </div>
+          <div>
+            <div class="video">
+              <iframe src="https://www.youtube.com/embed/VIDEO_ID_2" title="Vidéo 2" allowfullscreen></iframe>
+            </div>
+            <p class="legende">Titre de la vidéo 2</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Prestations réalisées ===== -->
+    <section style="background:#fff;">
+      <div class="conteneur">
+        <h2>Ils nous ont fait confiance</h2>
+        <!-- Remplacez par les vrais organisateurs chez qui vous avez joué -->
+        <div class="grille">
+          <div class="carte">
+            <h3>🏛️ Mairies et comités des fêtes</h3>
+            <p>Nom de la commune — carnaval, 14 juillet, fête du village…</p>
+          </div>
+          <div class="carte">
+            <h3>💍 Mariages et fêtes privées</h3>
+            <p>Animation de vin d'honneur, entrée des mariés, soirées.</p>
+          </div>
+          <div class="carte">
+            <h3>⚽ Clubs et associations</h3>
+            <p>Nom du club — matchs, tournois, remises de prix.</p>
+          </div>
+          <div class="carte">
+            <h3>🏢 Entreprises</h3>
+            <p>Nom de l'entreprise — inaugurations, soirées d'entreprise.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Appel à l'action ===== -->
+    <div class="accueil">
+      <p class="slogan">Envie de nous voir à votre événement ?</p>
+      <a href="mailto:contact@exemple.fr" class="bouton">Nous contacter</a>
+    </div>
+  </main>
+
+  <!-- Agrandissement d'une photo au clic -->
+  <div class="visionneuse" id="visionneuse" hidden>
+    <button class="fermer" aria-label="Fermer">×</button>
+    <img id="visionneuse-img" alt="">
+    <p id="visionneuse-texte"></p>
+  </div>
+
+  <footer>
+    <p>© 2026 Fanfare 12°5 — <a href="mailto:contact@exemple.fr">contact@exemple.fr</a></p>
+  </footer>
+
+  <script>
+    // Filtres de la galerie
+    document.querySelectorAll('.filtre').forEach(function (bouton) {
+      bouton.addEventListener('click', function () {
+        document.querySelectorAll('.filtre').forEach(function (b) { b.classList.remove('actif'); });
+        bouton.classList.add('actif');
+        var choix = bouton.dataset.filtre;
+        document.querySelectorAll('.galerie figure').forEach(function (fig) {
+          fig.hidden = !(choix === 'tout' || fig.dataset.categorie === choix);
+        });
+      });
+    });
+
+    // Agrandir une photo au clic
+    var visionneuse = document.getElementById('visionneuse');
+    document.querySelectorAll('.galerie figure').forEach(function (fig) {
+      var img = fig.querySelector('img');
+      if (!img) return; // pas encore de photo
+      fig.style.cursor = 'zoom-in';
+      fig.addEventListener('click', function () {
+        document.getElementById('visionneuse-img').src = img.src;
+        document.getElementById('visionneuse-img').alt = img.alt;
+        document.getElementById('visionneuse-texte').textContent = fig.querySelector('figcaption').textContent;
+        visionneuse.hidden = false;
+      });
+    });
+    visionneuse.addEventListener('click', function () { visionneuse.hidden = true; });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') visionneuse.hidden = true; });
+  </script>
+
+</body>
+</html>
